@@ -1,6 +1,6 @@
 # LeT: Large Embedding Transformer
 
-**[Blog post](https://sihanxu.me/large-embedding-transformer/)** · **[Models](https://huggingface.co/collections/SixAILab/large-embedding-transformers-6b2ae95f2b3ac8ddac2336af)**
+**[Blog post](https://sihanxu.me/large-embedding-transformer/)** · **[Models](https://huggingface.co/collections/SixAILab/large-embedding-transformers)**
 
 A Large Embedding Transformer (LeT) is one Transformer that reads and writes text and images by predicting the next
 embedding instead of the next token. Text tokens and image patches go in as embeddings, and the model is trained
