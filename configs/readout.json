@@ -1,0 +1,24 @@
+{
+  "input_size": 16,
+  "in_channels": 1024,
+  "patch_size": [
+    1,
+    1
+  ],
+  "hidden_size": [
+    1440,
+    2048
+  ],
+  "depth": [
+    28,
+    2
+  ],
+  "num_heads": [
+    20,
+    16
+  ],
+  "mlp_ratio": 4.0,
+  "base_model_depth": 8,
+  "num_t_tokens": 4,
+  "num_c_tokens": 256
+}

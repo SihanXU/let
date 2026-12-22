@@ -1,0 +1,77 @@
+{
+  "_comment": "Image-caption data of the LeT runs. Generation (caption-first, 80%) sees every source (MONET: half Florence-2 detailed captions, half alt-text); captioning (image-first, 20%) only short COCO-style captions (LAION-COCO BLIP, BLIP3o short, COCO). Sources are sampled in proportion to their pairs.",
+  "caption_first_prob": 0.8,
+  "caption_first": [
+    {
+      "name": "monet",
+      "format": "parquet",
+      "files": "data/monet/*/*/*.parquet",
+      "image_column": "thumbnail",
+      "captions": {
+        "caption_florence-2-large": 0.5,
+        "caption_original": 0.5
+      },
+      "pairs": 103816750
+    },
+    {
+      "name": "laion_coco",
+      "format": "parquet",
+      "files": "data/laion-coco/*.parquet",
+      "image_column": "image",
+      "captions": {
+        "caption": 1.0
+      },
+      "pairs": 11123085
+    },
+    {
+      "name": "blip3o_short",
+      "format": "wds",
+      "files": "data/blip3o-short/*.tar",
+      "captions": {
+        "txt": 1.0
+      },
+      "pairs": 4850000
+    },
+    {
+      "name": "coco",
+      "format": "parquet",
+      "files": "data/coco2014/train/*.parquet",
+      "image_column": "image",
+      "captions": {
+        "captions": 1.0
+      },
+      "pairs": 113287
+    }
+  ],
+  "image_first": [
+    {
+      "name": "laion_coco",
+      "format": "parquet",
+      "files": "data/laion-coco/*.parquet",
+      "image_column": "image",
+      "captions": {
+        "caption": 1.0
+      },
+      "pairs": 11123085
+    },
+    {
+      "name": "blip3o_short",
+      "format": "wds",
+      "files": "data/blip3o-short/*.tar",
+      "captions": {
+        "txt": 1.0
+      },
+      "pairs": 4850000
+    },
+    {
+      "name": "coco",
+      "format": "parquet",
+      "files": "data/coco2014/train/*.parquet",
+      "image_column": "image",
+      "captions": {
+        "captions": 1.0
+      },
+      "pairs": 113287
+    }
+  ]
+}
